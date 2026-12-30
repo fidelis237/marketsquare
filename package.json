@@ -1,0 +1,7 @@
+{
+  "name": "marketsquare",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "dev": "wrangler dev --local", "deploy": "wrangler deploy", "db:local": "wrangler d1 migrations apply marketsquare-db --local", "db:remote": "wrangler d1 migrations apply marketsquare-db --remote" },
+  "devDependencies": { "wrangler": "4.177.0" }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 60 1250 680" width="1250" height="680" role="img" aria-label="Market Square">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fd043"/><stop offset="1" stop-color="#12902a"/></linearGradient>
+<linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2a1f"/><stop offset="1" stop-color="#c40d0d"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset=".6" stop-color="#ffd23f"/><stop offset="1" stop-color="#ffe680"/></linearGradient>
+</defs>
+<!-- roof -->
+<path d="M775 82 C700 205 510 290 292 314 C490 302 650 252 775 150 C900 252 1060 302 1252 314 C1040 290 850 205 775 82Z" fill="url(#gold)"/>
+<path d="M330 306 L775 108 L1215 306Z" fill="#f59e0b" opacity=".28"/>
+<path d="M730 268 V215 a45 45 0 0 1 90 0 V268Z" fill="url(#gold)" opacity=".9"/><path d="M775 172 V268 M730 222 H820" stroke="#7a4a00" stroke-width="4" opacity=".55"/>
+<path d="M642 232 H672 V274 H642Z M898 232 H932 V282 H898Z" fill="url(#gold)" opacity=".8"/>
+<!-- M -->
+<path d="M350 662 V316 H448 L526 474 L604 316 H702 V662 H610 V478 L566 566 H486 L442 478 V662Z" fill="url(#gr)"/>
+<!-- S -->
+<path d="M1088 384 C1048 330 884 322 862 402 C842 480 1062 492 1094 562 C1122 640 906 664 812 602" fill="none" stroke="url(#rd)" stroke-width="96"/>
+<!-- cart -->
+<g fill="none" stroke="#1db32e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path d="M1130 470 H1176 L1214 608 H1330 L1368 500 H1196"/></g>
+<circle cx="1240" cy="658" r="21" fill="#1db32e"/><circle cx="1318" cy="658" r="21" fill="#1db32e"/>
+<!-- swoosh -->
+<path d="M296 700 C520 560 800 420 1024 414 C1094 414 1134 440 1146 474 C1100 446 1050 440 1000 448 C780 470 520 592 296 700Z" fill="url(#sw)"/>
+</svg>

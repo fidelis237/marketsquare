@@ -1,0 +1,20 @@
+{
+  "name": "marketsquare",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "preview_urls": false,
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/photo/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "marketsquare-db", "database_id": "1f6e270d-fca4-44e2-9c36-b687b7bb7d79", "migrations_dir": "migrations" }
+  ],
+  "r2_buckets": [
+    { "binding": "PHOTOS", "bucket_name": "marketsquare-photos" }
+  ],
+  "triggers": { "crons": ["0 3 * * *"] }
+}

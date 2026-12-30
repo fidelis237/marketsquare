@@ -1,0 +1,13 @@
+wrangler.jsonc
+.assetsignore
+README.md
+DEPLOY.md
+node_modules
+package.json
+package-lock.json
+worker
+migrations
+.git
+.wrangler
+.gitignore
+.dev.vars
